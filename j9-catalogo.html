@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J9 · Tu cupo ya está aprobado | Catálogo</title>
+<meta name="description" content="Catálogo J9: elige tu electrodoméstico o tecnología y compra hoy por WhatsApp con tu cupo aprobado de Somos EPM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- =========================================================
+     ZONA EDITABLE RÁPIDA
+     Para cambiar textos de campaña, número de WhatsApp del
+     almacén o vigencia de la oferta, edita las constantes
+     al inicio de app.js (sección "CONFIGURACIÓN EDITABLE").
+     ========================================================= -->
+
+<!-- Barra superior -->
+<header class="barra-superior">
+  <div class="contenedor barra-superior__inner">
+    <div class="marca">
+      J9 <span class="marca__sello">✓ Cupo aprobado · Somos EPM</span>
+    </div>
+    <a id="wa-barra" class="barra-superior__cta" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.58 1.38 5.08L2 22l5.2-1.48a9.9 9.9 0 0 0 4.85 1.27h.01c5.46 0 9.9-4.45 9.9-9.9C21.97 6.45 17.52 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.88.83-3.02-.2-.31a8.18 8.18 0 1 1 6.95 3.78zm4.49-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.15.17-.29.18-.54.06-.25-.12-1.06-.39-2.01-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.39.11-.52.12-.12.27-.31.41-.46.14-.16.18-.27.27-.45.09-.18.05-.33-.02-.46-.08-.12-.6-1.44-.82-1.97-.22-.52-.44-.45-.6-.46-.16-.01-.34-.01-.52-.01-.18 0-.46.06-.71.33-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.1 2.8.14.18 1.91 2.92 4.63 3.98 2.72 1.06 2.72.71 3.21.66.49-.05 1.46-.6 1.66-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="contenedor hero__grid">
+    <div>
+      <span class="hero__eyebrow">⏱ Oferta válida por tiempo limitado</span>
+      <h1 id="hero-titulo">Tu cupo con <span>Somos EPM</span> ya está aprobado</h1>
+      <p class="subt" id="hero-subtitulo">Elige tu electrodoméstico o tu tecnología en el catálogo y cómpralo hoy mismo por WhatsApp, sin filas y sin vueltas. Ofertas sujetas a disponibilidad.</p>
+      <div class="hero__ctas">
+        <a href="#catalogo" class="btn btn--ember">Ver catálogo ahora</a>
+        <a id="wa-hero" class="btn btn--whats" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.58 1.38 5.08L2 22l5.2-1.48a9.9 9.9 0 0 0 4.85 1.27h.01c5.46 0 9.9-4.45 9.9-9.9C21.97 6.45 17.52 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.88.83-3.02-.2-.31a8.18 8.18 0 1 1 6.95 3.78zm4.49-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.15.17-.29.18-.54.06-.25-.12-1.06-.39-2.01-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.39.11-.52.12-.12.27-.31.41-.46.14-.16.18-.27.27-.45.09-.18.05-.33-.02-.46-.08-.12-.6-1.44-.82-1.97-.22-.52-.44-.45-.6-.46-.16-.01-.34-.01-.52-.01-.18 0-.46.06-.71.33-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.1 2.8.14.18 1.91 2.92 4.63 3.98 2.72 1.06 2.72.71 3.21.66.49-.05 1.46-.6 1.66-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+          Comprar por WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Elemento de firma: boleta de cupo aprobado -->
+    <div class="boleta">
+      <span class="boleta__eyebrow">Boleta de cupo · Somos EPM</span>
+      <span class="boleta__titulo">Cupo disponible para hoy</span>
+      <div class="boleta__perforado"></div>
+      <div class="boleta__fila"><span>Estado</span><span>APROBADO</span></div>
+      <div class="boleta__fila"><span>Uso</span><span>Electrodomésticos · Tecnología</span></div>
+      <div class="boleta__fila"><span>Vigencia</span><span>Disponibilidad limitada</span></div>
+      <div class="boleta__perforado"></div>
+      <span class="boleta__sello-ok">✓ Listo para usar hoy</span>
+    </div>
+  </div>
+</section>
+
+<!-- Franja de urgencia -->
+<div class="franja-urgencia">
+  <div class="franja-urgencia__track" aria-hidden="true">
+    <span>🔥 Aprovecha hoy antes de que cambien las condiciones</span>
+    <span>📦 Ofertas sujetas a disponibilidad</span>
+    <span>✓ Cupo aprobado con Somos EPM</span>
+    <span>🚚 Entrega rápida en Medellín y alrededores</span>
+    <span>🔥 Aprovecha hoy antes de que cambien las condiciones</span>
+    <span>📦 Ofertas sujetas a disponibilidad</span>
+    <span>✓ Cupo aprobado con Somos EPM</span>
+    <span>🚚 Entrega rápida en Medellín y alrededores</span>
+  </div>
+</div>
+
+<!-- Compra por categorías -->
+<section class="seccion seccion--paper">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Compra por categorías</h2>
+        <p class="seccion__nota">Toca una categoría y ve directo a lo que necesitas.</p>
+      </div>
+    </div>
+    <div class="categorias" id="lista-categorias"></div>
+  </div>
+</section>
+
+<!-- Ofertas de esta semana -->
+<section class="seccion seccion--paper">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Ofertas de esta semana</h2>
+        <p class="seccion__nota">Precios especiales mientras dure el stock disponible.</p>
+      </div>
+    </div>
+    <div class="carrusel" id="carrusel-ofertas"></div>
+  </div>
+</section>
+
+<!-- Lo más buscado -->
+<section class="seccion seccion--paper">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Lo más buscado</h2>
+        <p class="seccion__nota">Los productos que más están pidiendo los clientes con cupo aprobado.</p>
+      </div>
+    </div>
+    <div class="carrusel" id="carrusel-buscados"></div>
+  </div>
+</section>
+
+<!-- Catálogo completo -->
+<section class="seccion seccion--paper" id="catalogo">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Catálogo completo</h2>
+        <p class="seccion__nota">Busca por nombre o filtra por categoría. Imágenes de referencia.</p>
+      </div>
+    </div>
+
+    <div class="barra-buscador">
+      <div class="campo-busqueda">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="buscador" placeholder="Buscar producto, ej: nevera, celular, televisor...">
+      </div>
+      <select class="select-filtro" id="filtro-categoria">
+        <option value="todas">Todas las categorías</option>
+      </select>
+    </div>
+
+    <div id="contenedor-catalogo"></div>
+  </div>
+</section>
+
+<!-- Confianza -->
+<section class="seccion seccion--night">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Compra con confianza</h2>
+        <p class="seccion__nota">Así de simple es comprar con tu cupo aprobado.</p>
+      </div>
+    </div>
+
+    <div class="beneficios">
+      <div class="beneficio">
+        <svg class="beneficio__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+        <h3>Cupo ya aprobado</h3>
+        <p>No necesitas trámites adicionales para comprar hoy.</p>
+      </div>
+      <div class="beneficio">
+        <svg class="beneficio__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"/></svg>
+        <h3>Cuotas claras</h3>
+        <p>Tu asesor te explica las condiciones antes de confirmar.</p>
+      </div>
+      <div class="beneficio">
+        <svg class="beneficio__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        <h3>Asesoría por WhatsApp</h3>
+        <p>Resolvemos tus dudas en minutos, sin filas ni llamadas.</p>
+      </div>
+      <div class="beneficio">
+        <svg class="beneficio__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M16 3v4M8 3v4"/></svg>
+        <h3>Entrega rápida</h3>
+        <p>Despachamos en cuanto confirmas tu pedido por WhatsApp.</p>
+      </div>
+    </div>
+
+    <div class="testimonios">
+      <div class="testimonio">
+        Pedí mi nevera un viernes y el mismo fin de semana ya la tenía instalada en casa. Todo por WhatsApp, sin complicaciones.
+        <cite>— Cliente J9, Medellín</cite>
+      </div>
+      <div class="testimonio">
+        Tenía el cupo de Somos EPM y no sabía en qué usarlo. El catálogo me ayudó a decidir rápido y el asesor confirmó todo en minutos.
+        <cite>— Cliente J9, Itagüí</cite>
+      </div>
+      <div class="testimonio">
+        Compré el combo de cocina y me explicaron las cuotas antes de pagar nada. Muy claro todo el proceso.
+        <cite>— Cliente J9, Bello</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="seccion seccion--paper">
+  <div class="contenedor">
+    <div class="seccion__header">
+      <div>
+        <h2 class="seccion__titulo">Preguntas frecuentes sobre tu cupo aprobado</h2>
+      </div>
+    </div>
+
+    <div class="faq" id="lista-faq">
+      <div class="faq__item">
+        <button class="faq__pregunta">¿Qué significa que mi cupo ya está aprobado?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq__respuesta"><p>Significa que Somos EPM, nuestro aliado financiero, ya evaluó tu información y tienes un monto disponible para usar en productos de J9, sin trámites adicionales de tu parte.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__pregunta">¿Qué documentos necesito para comprar?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq__respuesta"><p>Generalmente solo tu cédula. Nuestro asesor te confirma por WhatsApp si se requiere algún documento adicional según el producto elegido.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__pregunta">¿Cuánto tiempo tengo para usar mi cupo?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq__respuesta"><p>Las condiciones pueden cambiar, por eso te recomendamos confirmar tu compra cuanto antes. Tu asesor te indica la vigencia exacta de tu cupo.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__pregunta">¿Los precios y la disponibilidad están garantizados?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq__respuesta"><p>Los precios del catálogo son de referencia y están sujetos a disponibilidad de inventario. El precio final se confirma con tu asesor antes de cerrar la compra.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__pregunta">¿Cómo hago el pedido?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq__respuesta"><p>Elige el producto en el catálogo, toca el botón de WhatsApp y un asesor te confirma stock, cuotas y tiempo de entrega.</p></div>
+      </div>
+    </div>
+
+    <p class="aviso">Imágenes de referencia. Precios y disponibilidad pueden cambiar.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="contenedor">
+    <div class="footer__top">
+      <div><strong>J9</strong> · Catálogo con cupo aprobado Somos EPM</div>
+      <div>Atención por WhatsApp todos los días</div>
+    </div>
+    <p>Las marcas mostradas son referencia de los productos disponibles y pertenecen a sus respectivos fabricantes. Ofertas sujetas a disponibilidad y aprobación final de cupo.</p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a id="wa-flotante" class="flotante-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.85.5 3.58 1.38 5.08L2 22l5.2-1.48a9.9 9.9 0 0 0 4.85 1.27h.01c5.46 0 9.9-4.45 9.9-9.9C21.97 6.45 17.52 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.09.88.83-3.02-.2-.31a8.18 8.18 0 1 1 6.95 3.78zm4.49-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.4-.12-.56.12-.17.25-.64.8-.78.96-.15.17-.29.18-.54.06-.25-.12-1.06-.39-2.01-1.24-.74-.66-1.24-1.47-1.39-1.72-.15-.25-.02-.39.11-.52.12-.12.27-.31.41-.46.14-.16.18-.27.27-.45.09-.18.05-.33-.02-.46-.08-.12-.6-1.44-.82-1.97-.22-.52-.44-.45-.6-.46-.16-.01-.34-.01-.52-.01-.18 0-.46.06-.71.33-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.1 2.8.14.18 1.91 2.92 4.63 3.98 2.72 1.06 2.72.71 3.21.66.49-.05 1.46-.6 1.66-1.18.2-.58.2-1.08.14-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+</a>
+
+<!-- productos.js: arreglo central de productos, usado como respaldo si falla la carga del JSON (p. ej. al abrir el HTML con doble clic) -->
+<script src="productos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
